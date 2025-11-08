@@ -1,0 +1,4 @@
+com\app\process\LoggingTest.class
+com\app\process\Beneficiary.class
+com\app\process\TransactionProcessing.class
+com\app\process\Account.class

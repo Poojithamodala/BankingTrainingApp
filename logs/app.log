@@ -1,0 +1,4 @@
+2025-11-07 14:54:20 INFO  com.app.process.LoggingTest - Info Message — Normal flow information
+2025-11-07 14:54:20 WARN  com.app.process.LoggingTest - Warning Message — Something might be off
+2025-11-07 14:54:20 ERROR com.app.process.LoggingTest - Error Message — Something failed
+2025-11-07 14:54:20 FATAL com.app.process.LoggingTest - Fatal Message — Critical system failure
